@@ -1,0 +1,11 @@
+{
+  "scenario": "search-filters",
+  "url": "http://127.0.0.1:3000/search",
+  "viewport": { "width": 390, "height": 844 },
+  "ready": "[data-testid='search-ready']",
+  "network": { "latencyMs": 150, "downloadKbps": 1600, "uploadKbps": 750 },
+  "actions": [
+    { "action": "click", "selector": "button[data-testid='apply-filters']" },
+    { "action": "waitFor", "selector": "[data-testid='results-ready']" }
+  ]
+}
